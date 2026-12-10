@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /*ajouter dans padding sans prob dans le volume de l'element*/
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body{
+   background-size: cover;
+   animation-name: example;
+   animation-duration: 30s;
+   animation-iteration-count: infinite;
+   display: flex;
+    flex-direction: column;
+    background-repeat: no-repeat;
+    min-height: 100vh;  /*view hori*/
+    overflow: hidden ;/* cacher ce qui est dehors*/
+}
+nav{
+   margin-top: 1.5%;
+   margin-bottom: 3%;
+}
+@keyframes example{
+    0%{
+      background-image: url(../images/455899.jpg);
+    }
+    25%{
+      background-image: url(../images/Article-Academic-Health-Centers-927897070.jpg);
+    }
+    50%{
+      background-image: url(../images/OIJjhM.webp);
+    }
+    75%{
+      background-image: url(../images/teldoc.webp);
+    }
+    100%{
+      background-image: url(../images/455899.jpg);
+    }
+ }
+.logo{
+   display: flex;
+   align-items: center;
+}
+ nav{
+    padding: 2% 6%;
+    display: flex;
+    align-items: baseline;
+ }
+ 
+ .corps{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ }
+ .corps h2{
+    font-size: 45px;
+    text-transform: uppercase;
+    color: rgb(216, 37, 37);
+    font-weight: normal;
+ }
+ .corps h1{
+    font-size: 70px;
+    color: blue;
+    font-weight: normal;
+ }
+ .bouton{
+    padding: 15px 35px;
+    margin-top: 30px;
+    text-decoration: none;
+    font-size: 25px;
+    color: black;
+    font-weight: bolder;
+ }
+ .bouton:hover{
+    color: red;
+    border: 2px solid blue;
+ }
+ p{
+    margin: 3% 0;
+    color:  blue;
+    font-size: 28px;
+    font-weight: normal;
+ }
+ .container-fluid a i{
+   color:white;
+ }
+.corps #a2{
+   margin-bottom: 7%;
+ }

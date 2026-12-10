@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+/vendor/
+/img/*
+!/img/no-image.jpg
+*.sql
+*.sql.gz
+!/docker/mysql-init/01-schema.sql

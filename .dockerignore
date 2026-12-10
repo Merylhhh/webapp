@@ -1,0 +1,14 @@
+.git
+.agents
+.codex
+.aws
+.env
+.env.*
+vendor
+docker
+docker-compose.yml
+Dockerfile
+README.md
+configurer-gmail.ps1
+*.sql
+*.sql.gz
